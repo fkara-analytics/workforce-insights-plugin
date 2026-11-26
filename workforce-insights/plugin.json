@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "workforce-insights",
+  "version": "0.1.0",
+  "description": "Ask workforce questions in plain language. Answers follow fixed metric definitions, show how each number was calculated and never reveal individuals. Prototype on synthetic data for a fictional company."
+}
